@@ -13,7 +13,7 @@ public class Expense {
 
     public Expense(double amount, String description, Boolean isRecurring, Category category , Date date) {
         this.id = idCounter++;
-        this.amount = amount;
+        setAmount(amount);
         this.description = description;
         this.isRecurring = isRecurring;
         this.category = category;
@@ -30,7 +30,7 @@ public class Expense {
 
     public void setAmount(double amount) {
         if (amount <= 0) {
-            throw new IllegalArgumentException();
+            throw new IllegalArgumentException("Amount must be greater than zero");
         }
         this.amount = amount;
     }
@@ -65,5 +65,9 @@ public class Expense {
 
     public void setCategory(Category category) {
         this.category = category;
+    }
+    @Override
+    public String toString() {
+        return "{id:" + id + ", amount: " + amount + ", date: " + date + ", description: " + description + ", isRecurring: " + isRecurring + ", category: " + category + "}";
     }
 }
