@@ -11,6 +11,13 @@ public class MonthlyIncome {
         setAmount(amount);
     }
 
+    // Constructor for loading from database
+    public MonthlyIncome(long id, String month, double amount) {
+        this.id = id;
+        setMonth(month);
+        setAmount(amount);
+    }
+
     public long getId() {
         return id;
     }

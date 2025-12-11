@@ -20,6 +20,16 @@ public class Expense {
         this.date = date;
     }
 
+    // Constructor for loading from database
+    public Expense(long id, double amount, String description, Boolean isRecurring, Category category, Date date) {
+        this.id = id;
+        setAmount(amount);
+        this.description = description;
+        this.isRecurring = isRecurring;
+        this.category = category;
+        this.date = date;
+    }
+
     public long getId() {
         return id;
     }

@@ -10,6 +10,12 @@ public class Category {
         this.name = name;
     }
 
+    // Constructor for loading from database
+    public Category(long id, String name) {
+        this.id = id;
+        this.name = name;
+    }
+
     public long getId() {
         return id;
     }
